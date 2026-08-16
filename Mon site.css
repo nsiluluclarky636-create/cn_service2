@@ -1,0 +1,130 @@
+body{
+width: 100%;
+font-family: Arial, Helvetica, sans-serif;
+}
+.logox{
+
+    width: 180px;
+    border-radius: 250px;
+    position: relative;
+    left: 20%;
+    top: 5px;
+}
+#logo{
+    background-color: black;
+    border-radius: 50px;
+}
+
+.telephone{
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    left: 80px;
+    bottom: unset;
+}
+
+.title2{
+    text-align: center;
+}
+   
+a{
+    text-decoration: none;
+     color: aliceblue;
+    font-size: 25px;
+    font-weight: bolder;
+    background-color: green;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px;
+}
+#service{
+    background-color: rgb(0, 0, 255);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 700px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+    position: relative;
+    left: 300px;
+
+}
+
+.h4{
+    color: green;
+    left: 50px;
+    top: 0px;
+}
+
+.Email{
+    position: relative;
+    left: 300px;
+}
+
+.tel{
+    position: relative;
+    left: 601px;
+}
+
+#info_page{
+    background-color: rgba(0, 128, 55, 0.57);
+    text-align: center;
+    width: 500px;
+    border-radius: 80px;
+    padding: 5px;
+    margin: 5px;
+     display: none;
+    position: relative;
+    left:800px;
+}
+
+p{
+    color: whitesmoke;
+}
+
+.btninfo_c{
+    background-color: green;
+    color:whitesmoke ;
+    font-size: 25px;
+    position: absolute;
+    border-radius: 20px;
+    font-weight: bolder;
+    position: relative;
+    left: 1100px;
+    bottom: 360px;
+
+}
+
+#btn_fermer{
+    background-color: rgba(81, 128, 0, 0);
+    color:whitesmoke ;
+    font-size: 17px;
+    position: relative;
+    border-radius: 20px;
+    font-weight: bolder;
+    color: blue;
+}
+
+#footer_p{
+    background-color: black;
+    border-radius: 50px;
+    margin: 50px;
+    padding: 50px;
+}
+
+
+
+                        /* Page service_cn */
+
+#img_service{
+    width: 600px;
+    position: relative;
+    left: 32%;
+}
+
+.propo{
+    text-align: center;
+    color: blue;
+}
+                        

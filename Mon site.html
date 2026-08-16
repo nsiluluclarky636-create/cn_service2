@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Acceuil_Cnsilulu</title>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta charset="UTF-8">
+            <link rel="stylesheet" href="Mon site.css">
+        </head>
+        <body>
+          <div  id= "logo">
+              <span class="telephone">Tél: +243837936582 ou +243896851527</span>
+              <img src="img2/file_00000000185471fd9a0e1aa25d80a7de.png" alt=""class= "logox">
+                    <br><br>
+          </div>
+                <br><br>
+          <div class="title2">
+                <h1 id="grand_titre"> Bienvenue sur le site de Cnsilulu Service</h1>
+          </div>
+          <button id="btn_info" class="btninfo_c">Info Cn service</button>
+
+          <div id="info_page">
+                <h2><i class="bi bi_shop"></i>Cnsilulu Service</h2>
+                <p>
+                    <strong>Cn service est une petite entreprise crée par <strong>Nsilulu Makaya Clarky</strong> (Fondateur) <br>et proposant different service de qualité dans diverse domaine tels que <strong>l'éléctricité; l'informatique; l'art et certain domaine lié a la construction. </strong><br>
+                    Elle a pour objectif des fournir une préstation de qualité et fiable a ses client et favorisé une jeunesse qui veux s'incerer dans le monde du travail. <br>
+                    Votre satisfaction et notre objectif principale. <br>
+                    Alors n'exité pas et contacter nous👇
+                </p>
+                <BUtton id="btn_fermer">Fermer</BUtton>
+          </div>
+
+        <div id="service">
+                <a href="service_cnsilulu.html" target="_blank"><h2 class="sev">Service</h2></a>
+        </div>
+       
+         <div id="footer_p">
+            <div id="contact">
+                <h3 class="h4"><span>Contacter nous sur notre:</span></h3>
+                  <a href="htttp://wa.me/243837936582" target="_blank" class="tel">
+                       <i class="bi bi-whatsapp"></i>WhatsApp
+                  </a>
+                  <a href="mailto:nsiluluclarky636@gmail.com" target="_blank" class="Email">
+                       <i class="bi bi-envelope-fill"></i> Email
+                  </a>
+          </div>       
+         </div>
+        <script>
+            const infobtn = document.getElementById('btn_info');
+            const pageinfo = document.getElementById('info_page');
+            const btnfermer = document.getElementById('btn_fermer');
+            infobtn.addEventListener('click', open);
+            function open(){
+                pageinfo.style.display = 'block';
+            }
+            btnfermer.addEventListener('click', close);
+            function close(){
+                pageinfo.style.display = 'none';
+            }
+            /*
+            const infoBtn = document.getElementById('infoCnsBtn');
+                    const modal = document.getElementById('info');
+                    const closeModalBtn = document.querySelector('.close-modal');
+
+                    // Ouvrir la modale au clic sur le bouton clignotant
+                    infoBtn.addEventListener('click', () => {
+                        modal.style.display = 'flex';
+                    });
+
+                    // Fermer la modale avec le bouton Fermer
+                    closeModalBtn.addEventListener('click', () => {
+                        modal.style.display = 'none';
+                    });
+
+                    // Fermer la modale si on clique à l'extérieur du contenu
+                    window.addEventListener('click', (event) => {
+                        if (event.target === modal) {
+                            modal.style.display = 'none';
+                        }
+                    });*/
+        </script>
+        </body>
+    </html>
+
+    
